@@ -1,0 +1,9 @@
+.vs/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+UserSettings/
+Logs/
+*.vsconfig
+*.sln
+*.csproj
